@@ -1,0 +1,136 @@
+import { useState } from "react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { motion } from "framer-motion";
+export default function CafeApp() {
+  const [cart, setCart] = useState([
+  const menu = [
+    { id: 1, name: "Cappuccino", price: 120 },
+    { id: 2, name: "Latte", price: 140 },
+    { id: 3, name: "Espresso", price: 100 },
+    { id: 4
+  const a   };
+
+  return (
+    <div className="min-h-screen bg-gray-      <h1 classN      <div className="grid md:grid-cols-2 lg:gri        {menu.map((item          <motion.div key={item.id} whileHover={{ scale: 1.0            <Card className="rounded-2xl shadow-lg">
+                <h2 className="te              <Butimport { useState } from "react";
+import { Card, CardCimport { import { motion } from "framer-motion";
+      Add to Cart
+                                       ))}
+      </div>
+
+
+
+
+            <h2export default function CafeApp() {
+  const [cart, 
+
+
+  const menu = [
+    { id: 1, na    { id: 2, name: "Latte", price: 140 },
+    { id: 3, name: "Espresso", price: 100 },
+    { id: 4, name: "Cold Coffee", price: 160 },
+  ];
+
+
+  const addToCart = (item) => {
+    setCart([...cart, item]);
+  };
+
+  return (
+    <div className="min-h-screen bg-gray-100 p-6">
+      <h1 className="text-3xl font-bold mb-6 text-center">☕ Cafe Delight</h1>
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {menu.map((item) => (
+          <motion.div key={item.id} whileHover={{ scale: 1.05 }}>
+            <Card className="rounded-2xl shadow-lg">
+              <CardContent className="p-4">
+                <h2 className="text-xl font-semibold">{item.name}</h2>
+                <p className="text-gray-600">₹{item.price}</p>
+                <Button className="mt-3 w-full" onClick={() => addToCart(item)}>
+                  Add to Cart
+                </Button>
+              </CardContent>
+            </Card>
+          </motion.div>
+) : (
+          <ul className="bg-white p-4 rounded-xl shadow">
+            {cart.map((item, index) => (
+              <li key={index} className="border-b py-2">
+                {item.name} - ₹{item.price}
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </div>
+  );
+}
+      </div>
+import { useState } from "react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { motion } from "framer-motion";
+export default function CafeApp() {
+  const [cart, setCart] = useState([
+  const menu = [
+    { id: 1, name: "Cappuccino", price: 120 },
+    { id: 2, name: "Latte", price: 140 },
+    { id: 3, name: "Espresso", price: 100 },
+    { id: 4, name: "Cold Cof  ];
+
+  const addToCart = (item) => {
+   };
+
+  return (
+    <div className="min-h-screen bg-gray-      <h1 classN      <div className="grid md:grid-cols-2 lg:gri        {menu.map((item          <motion.div key={item.id} whileHover={{ scale: 1.0            <Card className="rounded-2xl shadow-lg">
+                <h2 className="te              <Butimport { useState } from "react";
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { motion } from "framer-motion";
+                  Add to Cart
+                                       ))}
+      </div>
+
+            <h2export default function CafeApp() {
+  const [cart, setCart] = useState([]);
+
+  const menu = [
+    { id: 1, name: "Cappuccino", price: 120 },
+    { id: 2, name: "Latte", price: 140 },
+    { id: 3, name: "Espresso", price: 100 },
+    { id: 4, name: "Cold Coffee", price: 160 },
+  ];
+  const addToCart = (item) => {
+    setCart([...cart, item]);
+  };
+  return (
+    <div className="min-h-screen bg-gray-100 p-6">
+      <h1 className="text-3xl font-bold mb-6 text-center">☕ Cafe Delight</h1>
+      <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {menu.map((item) => (
+          <motion.div key={item.id} whileHover={{ scale: 1.05 }}>
+            <Card className="rounded-2xl shadow-lg">
+              <CardContent className="p-4">
+                <h2 className="text-xl font-semibold">{item.name}</h2>
+                <p className="text-gray-600">₹{item.price}</p>
+                <Button className="mt-3 w-full" onClick={() => addToCart(item)}>
+                  Add to Cart
+                </Button>
+              </CardContent>
+            </Card>
+          </motion.div>
+) : (
+          <ul className="bg-white p-4 rounded-xl shadow">
+            {cart.map((item, index) => (
+              <li key={index} className="border-b py-2">
+                {item.name} - ₹{item.price}
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </div>
+  );
+}
+      </div>
